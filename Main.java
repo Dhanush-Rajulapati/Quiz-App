@@ -22,7 +22,8 @@ public class Main {
                 "An abstract class can be instantiated directly.", 1, false));
         quiz.addQuestion(new TrueFalseQuestion(
                 "Method overriding is an example of runtime polymorphism.", 1, true));
-
+        quiz.addQuestion(new TrueFalseQuestion(
+                "In abstract classes concrete methods are also allowed.", 1, true));
         quiz.start(student, sc);
         quiz.showResult(student);
         sc.close();
