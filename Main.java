@@ -22,7 +22,10 @@ public class Main {
                 "An abstract class can be instantiated directly.", 1, false));
         quiz.addQuestion(new TrueFalseQuestion(
                 "Method overriding is an example of runtime polymorphism.", 1, true));
-
+        quiz.addQuestion(new MultipleChoiceQuestion(
+                "Which of the following is NOT a Java access modifier?", 1,
+                new String[]{"public", "private", "protected", "package"}, 'D'
+        ));
         quiz.start(student, sc);
         quiz.showResult(student);
         sc.close();
